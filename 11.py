@@ -16,7 +16,7 @@
 # print("Even numbers list:", even_numbers)
 # print("Odd numbers list:", odd_numbers)
 
-## 1. Lists
+## LISTS
 
 numbers = (10, 201, 22, 37, 100, 999, 87, 351)
 
@@ -25,3 +25,4 @@ odd_numbers = [n for n in numbers if n % 2 != 0]
 
 print(even_numbers)
 print(odd_numbers)
+
